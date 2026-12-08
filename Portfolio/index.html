@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <meta name="description" content="Personal portfolio">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="nav-brand" href="#top" data-fill="name">Your Name</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#highlights">Highlights</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <section class="hero container">
+      <p class="hero-kicker" data-fill="role">What you do</p>
+      <h1 data-fill="name">Your Name</h1>
+      <p class="hero-tagline" data-fill="tagline">One sentence about you.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">See my work</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h2>About</h2>
+      <div id="about-text" class="prose"></div>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2>Projects</h2>
+      <div id="project-grid" class="grid"></div>
+    </section>
+
+    <section id="highlights" class="section container">
+      <h2>Highlights</h2>
+      <ol id="highlight-list" class="highlights"></ol>
+    </section>
+
+    <section id="skills" class="section container">
+      <h2>Skills</h2>
+      <div id="skill-groups" class="skill-groups"></div>
+    </section>
+
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <ul id="contact-links" class="contact-links"></ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="year"></span> <span data-fill="name">Your Name</span></p>
+  </footer>
+
+  <script src="scripts/data.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>
